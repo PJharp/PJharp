@@ -29,32 +29,18 @@ Participo do programa **Programadores do Amanhã**, aprofundando meus conhecimen
 
 ## Etapas da minha trajetória
 
-<table>
-<tr>
-<td width="64" align="center"><img src="https://img.shields.io/badge/01-8B5CF6?style=flat-square" alt="Etapa 1"/></td>
-<td><strong>🎓 Formação acadêmica — UNIFOR</strong><br/>Bacharelado em Análise e Desenvolvimento de Sistemas.<br/><sub>Construção da base em tecnologia, lógica e desenvolvimento.</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/02-7C3AED?style=flat-square" alt="Etapa 2"/></td>
-<td><strong>🐍 Fundamentos e projetos acadêmicos</strong><br/>Python, Java e Programação Orientada a Objetos.<br/><sub>Calculadora de Gastos, Agenda Pessoal e Minha Universidade.</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/03-6366F1?style=flat-square" alt="Etapa 3"/></td>
-<td><strong>🚀 Formação complementar — Programadores do Amanhã</strong><br/>JavaScript, Node.js, APIs REST e bancos de dados.<br/><sub>Aprendizado técnico e desenvolvimento de habilidades colaborativas.</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/04-3B82F6?style=flat-square" alt="Etapa 4"/></td>
-<td><strong>🛒 MercadoÁgil 2.0 — experiência em equipe</strong><br/>Projeto colaborativo de API REST para marketplace.<br/><sub>Documentação Swagger/OpenAPI, validação de endpoints, testes e integração por Pull Requests.</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/05-0EA5E9?style=flat-square" alt="Etapa 5"/></td>
-<td><strong>🧩 Projetos autorais</strong><br/>Organizador de Arquivos e Procurador de Vagas.<br/><sub>Aplicação de conhecimentos em Python, automação, APIs e organização de dados.</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/06-06B6D4?style=flat-square" alt="Etapa 6"/></td>
-<td><strong>🎯 Próximo capítulo</strong><br/>Conquistar uma oportunidade profissional em tecnologia.<br/><sub>Transformar aprendizado em soluções, experiência e contribuição para uma equipe.</sub></td>
-</tr>
-</table>
+<div align="center">
+
+| | Etapa | O que representa |
+|:--:|---|---|
+| 🎓 | **Formação acadêmica · UNIFOR** | Bacharelado em Análise e Desenvolvimento de Sistemas. Construção da base em tecnologia, lógica e desenvolvimento. |
+| <img src="https://skillicons.dev/icons?i=python,java" height="34" alt="Python e Java"/> | **Fundamentos e projetos acadêmicos** | Python, Java e Programação Orientada a Objetos. Calculadora de Gastos, Agenda Pessoal e Minha Universidade. |
+| 🚀 | **Programadores do Amanhã** | Formação complementar em JavaScript, Node.js, APIs REST e bancos de dados, com desenvolvimento de habilidades colaborativas. |
+| 🛒 | **MercadoÁgil 2.0** | Experiência em equipe com API REST para marketplace: documentação Swagger/OpenAPI, validação de endpoints, testes e integração por Pull Requests. |
+| 🧩 | **Projetos autorais** | Organizador de Arquivos e Procurador de Vagas: aplicação de conhecimentos em Python, automação, APIs e organização de dados. |
+| 🎯 | **Próximo capítulo** | Conquistar uma oportunidade profissional em tecnologia e transformar aprendizado em soluções, experiência e contribuição para uma equipe. |
+
+</div>
 
 ---
 
