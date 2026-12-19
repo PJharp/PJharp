@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Procurador de Vagas — projeto em planejamento</title><desc id="d">Ilustração conceitual de uma aplicação para pesquisar, filtrar e organizar oportunidades de emprego.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17152e"/><stop offset="1" stop-color="#123047"/></linearGradient><linearGradient id="a"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="1200" height="360" rx="26" fill="url(#b)"/><circle cx="1070" cy="30" r="160" fill="#a78bfa" opacity=".07"/>
+<text x="65" y="75" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">PROJETO AUTORAL • EM PLANEJAMENTO</text>
+<text x="65" y="145" fill="#fff" font-family="Arial,sans-serif" font-size="52" font-weight="700">Procurador de Vagas</text>
+<text x="68" y="190" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="23">Uma ideia para organizar a busca por oportunidades</text>
+<g transform="translate(720 68)"><rect width="400" height="225" rx="18" fill="#0b1220" stroke="#475569" stroke-width="2"/><rect x="22" y="22" width="356" height="42" rx="9" fill="#1e293b"/><circle cx="43" cy="43" r="7" fill="#a78bfa"/><text x="64" y="49" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="16">Buscar oportunidades...</text>
+<rect x="22" y="82" width="356" height="52" rx="9" fill="#172b3b"/><circle cx="49" cy="108" r="12" fill="#38bdf8" opacity=".8"/><rect x="75" y="98" width="145" height="8" rx="4" fill="#cbd5e1"/><rect x="75" y="113" width="95" height="6" rx="3" fill="#64748b"/>
+<rect x="22" y="146" width="356" height="52" rx="9" fill="#172b3b"/><circle cx="49" cy="172" r="12" fill="#34d399" opacity=".8"/><rect x="75" y="162" width="175" height="8" rx="4" fill="#cbd5e1"/><rect x="75" y="177" width="115" height="6" rx="3" fill="#64748b"/>
+</g>
+<text x="68" y="280" fill="#a5b4fc" font-family="Arial,sans-serif" font-size="17">Pesquisa • Filtros • Histórico de candidaturas • Organização</text>
+<path d="M68 310 H440" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
+</svg>
