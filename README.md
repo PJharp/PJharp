@@ -1,123 +1,152 @@
-# 👋 Olá! Eu sou Paulo Jonathan Ribeiro Luz
+<div align="center">
 
-🎓 **Bacharel em Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação**
+<img src="assets/mercadoagil-banner.svg" alt="MercadoÁgil 2.0 — API REST para gerenciamento de pedidos" width="100%" />
 
-Bem-vindo ao meu GitHub!
+# Olá! Eu sou Paulo Jonathan Ribeiro Luz
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade de Fortaleza (UNIFOR) e estou construindo minha trajetória profissional na área de Tecnologia da Informação.
+### Desenvolvedor Full Stack em formação | Análise e Desenvolvimento de Sistemas
 
-Atualmente, participo do programa **Programadores do Amanhã**, com foco em JavaScript, Node.js e desenvolvimento de habilidades comportamentais para o ambiente corporativo.
+<a href="https://www.linkedin.com/in/paulo-luz-899303434/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://github.com/PJharp"><img src="https://img.shields.io/badge/GitHub-PJharp-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 
-Tenho interesse em diferentes áreas da tecnologia, como desenvolvimento de software, suporte técnico, hardware, infraestrutura, banco de dados e inteligência artificial.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Aprendizado+cont%C3%ADnuo+e+desenvolvimento;Tecnologia+para+resolver+problemas+reais;Colabora%C3%A7%C3%A3o%2C+curiosidade+e+evolu%C3%A7%C3%A3o" alt="Apresentação animada" />
 
-Acredito no aprendizado contínuo, na colaboração e na tecnologia como ferramenta de transformação social.
-
-🚀 **Meu objetivo:** conquistar uma oportunidade na área de TI, aplicar meus conhecimentos em projetos reais e continuar evoluindo profissionalmente.
-
----
-
-## 🛠️ Tecnologias e conhecimentos
-
-### 💻 Linguagens e desenvolvimento
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### 🗄️ Banco de dados
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🤖 Inteligência artificial
-
-![AI](https://img.shields.io/badge/Inteligência_Artificial-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### 🔧 Outros conhecimentos
-
-- Programação Orientada a Objetos (POO)
-- Lógica de programação
-- Hardware e montagem de computadores
-- Ferramentas de Inteligência Artificial
-- Git e GitHub
-- Desenvolvimento de projetos acadêmicos
-- Resolução de problemas e aprendizado autodidata
-
-📚 **Atualmente estudando:** JavaScript, Node.js, SQL e aprimorando minhas habilidades em desenvolvimento de software.
+</div>
 
 ---
 
-## 📂 Projetos em destaque
+## Sobre mim
 
-### 🧮 Calculadora de Gastos
+Sou bacharel em **Análise e Desenvolvimento de Sistemas pela Universidade de Fortaleza (UNIFOR)** e estou construindo minha trajetória profissional em Tecnologia da Informação.
 
-Projeto desenvolvido em Python com foco na organização e no controle de despesas.
+Participo do programa **Programadores do Amanhã**, aprofundando meus conhecimentos em desenvolvimento Full Stack, especialmente JavaScript, Node.js, APIs REST e bancos de dados.
 
-**Tecnologias:** Python e lógica de programação.
+Gosto de aprender, colaborar com outras pessoas e transformar problemas em soluções práticas. Também tenho interesse em inteligência artificial, infraestrutura, hardware e inclusão digital.
 
-🔗 [Acessar meus repositórios](https://github.com/PJharp?tab=repositories)
+**Objetivo profissional:** conquistar uma oportunidade em tecnologia na qual eu possa contribuir com projetos reais e continuar evoluindo como desenvolvedor.
 
-### 📅 Agenda Pessoal
+## Tecnologias e conhecimentos
 
-Projeto acadêmico voltado para a organização de compromissos e atividades pessoais.
+<div align="center">
 
-**Objetivo:** praticar lógica de programação e desenvolvimento de aplicações.
+### Linguagens e desenvolvimento
 
-🔗 [Acessar meus repositórios](https://github.com/PJharp?tab=repositories)
+<img src="https://skillicons.dev/icons?i=python,js,java,nodejs,react" alt="Python, JavaScript, Java, Node.js e React" />
 
-### 🎓 Minha Universidade
+### Banco de dados, ferramentas e documentação
 
-Projeto desenvolvido em Java com foco nos conceitos de Programação Orientada a Objetos.
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,postman" alt="PostgreSQL, MySQL, SQLite, Git, GitHub e Postman" />
 
-**Conceitos praticados:**
-- Classes e objetos
-- Herança
-- Encapsulamento
-- ArrayList
+</div>
 
-🔗 [Acessar meus repositórios](https://github.com/PJharp?tab=repositories)
+- **Desenvolvimento:** lógica de programação, Programação Orientada a Objetos e fundamentos Full Stack.
+- **Back-end e APIs:** Node.js, Express, APIs REST e documentação com Swagger/OpenAPI.
+- **Dados:** SQL e fundamentos de bancos relacionais.
+- **Outros interesses:** inteligência artificial, manipulação de dados, hardware e suporte técnico.
 
-### 🌱 Projeto Social — Inclusão Digital
-
-Iniciativa independente de recuperação e montagem de computadores para crianças e adolescentes de comunidades em situação de vulnerabilidade social.
-
-**Objetivo:** contribuir para a inclusão digital e ampliar o acesso à tecnologia.
+> Tecnologias e conhecimentos apresentados refletem minha formação e prática em projetos; continuo aprofundando essas habilidades.
 
 ---
 
-## 📈 Minha trajetória na tecnologia
+## Projetos em destaque
 
-Minha jornada representa uma evolução contínua, desde a formação acadêmica até o desenvolvimento de projetos práticos e a preparação para o mercado de trabalho.
+### MercadoÁgil 2.0 — API de pedidos
 
-| Etapa | Desenvolvimento |
+<div align="center">
+  <a href="https://github.com/agnesfernanda/mercadoagil-squad-4">
+    <img src="assets/mercadoagil-banner.svg" alt="Banner do projeto MercadoÁgil 2.0" width="100%" />
+  </a>
+</div>
+
+Projeto colaborativo de desenvolvimento de uma **API REST para gerenciamento de pedidos de marketplace**, realizado com o Squad 4.
+
+**Minha contribuição no projeto**
+- Atuação na documentação da API com **Swagger UI e OpenAPI 3.0.3**.
+- Participação na validação e nos testes dos endpoints.
+- Colaboração na revisão e consolidação da documentação técnica.
+- Participação no fluxo de integração das entregas por Pull Requests.
+
+<details>
+  <summary><strong>Ver mais detalhes da minha participação</strong></summary>
+
+  **Documentação e qualidade**
+  - Organização dos contratos e das informações dos endpoints.
+  - Apoio à validação da API e à conferência das respostas.
+  - Revisão técnica e colaboração para deixar a documentação utilizável por outras pessoas desenvolvedoras.
+
+  **Entregas relacionadas**
+  - [PR #39 — Finalização da documentação e validação da API](https://github.com/agnesfernanda/mercadoagil-squad-4/pull/39)
+  - [PR #40 — Adição da interface Swagger UI](https://github.com/agnesfernanda/mercadoagil-squad-4/pull/40)
+
+  **Tecnologias do projeto:** Node.js, Express, PostgreSQL, Sequelize e Swagger/OpenAPI.
+</details>
+
+[**Acessar o repositório MercadoÁgil 2.0 →**](https://github.com/agnesfernanda/mercadoagil-squad-4)
+
+### Outros projetos e experiências
+
+<details>
+  <summary><strong>Calculadora de Gastos — Python</strong></summary>
+  Projeto de prática de lógica de programação com foco na organização e no controle de despesas.
+</details>
+
+<details>
+  <summary><strong>Agenda Pessoal</strong></summary>
+  Projeto acadêmico voltado à organização de compromissos e atividades, com foco nos fundamentos de desenvolvimento.
+</details>
+
+<details>
+  <summary><strong>Minha Universidade — Java</strong></summary>
+  Projeto acadêmico para praticar Programação Orientada a Objetos, incluindo classes, objetos, herança, encapsulamento e ArrayList.
+</details>
+
+<details>
+  <summary><strong>Inclusão Digital — iniciativa independente</strong></summary>
+  Iniciativa de recuperação e montagem de computadores para crianças e adolescentes de comunidades em situação de vulnerabilidade social, buscando ampliar o acesso à tecnologia.
+</details>
+
+---
+
+## Minha trajetória
+
+| Etapa | Experiência e evolução |
 |---|---|
-| 🎓 Formação | Análise e Desenvolvimento de Sistemas — UNIFOR |
-| 💻 Fundamentos | Lógica de programação e Python |
-| 🧩 Desenvolvimento | Programação Orientada a Objetos e projetos acadêmicos |
-| 🚀 Formação complementar | Programadores do Amanhã — JavaScript e Node.js |
-| 🗄️ Aprimoramento | SQL, banco de dados e desenvolvimento de software |
-| 🤖 Exploração | Inteligência Artificial e ferramentas de produtividade |
-| 🌱 Impacto social | Iniciativa independente de inclusão digital |
-| 🎯 Próximo objetivo | Primeira oportunidade profissional formal em TI |
+| Formação acadêmica | Bacharelado em Análise e Desenvolvimento de Sistemas — UNIFOR |
+| Fundamentos | Lógica de programação, Python e Java |
+| Projetos acadêmicos | POO, aplicações e resolução de problemas |
+| Formação complementar | Programadores do Amanhã |
+| Desenvolvimento Full Stack | JavaScript, Node.js, APIs REST e bancos de dados |
+| Projeto colaborativo | MercadoÁgil 2.0 — documentação, validação e integração |
+| Próximo passo | Evoluir projetos próprios e conquistar uma oportunidade em TI |
 
 ---
 
-## 📊 Estatísticas do GitHub
+## Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PJharp&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PJharp&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PJharp&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas" />
+</div>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PJharp&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
-
----
-
-## 🔗 Onde me encontrar
-
-[![GitHub](https://img.shields.io/badge/GitHub-PJharp-181717?style=for-the-badge&logo=github)](https://github.com/PJharp)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=PJharp&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</div>
 
 ---
 
-⭐ Obrigado por visitar meu perfil!
+## Vamos nos conectar?
 
-Fique à vontade para explorar meus projetos, acompanhar minha evolução e entrar em contato para oportunidades e colaborações na área de tecnologia.
+Tenho interesse em oportunidades de entrada na área de tecnologia, colaboração em projetos e troca de conhecimento.
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/paulo-luz-899303434/"><img src="https://img.shields.io/badge/LinkedIn-Paulo_Luz-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:paulo.anime3@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</div>
+
+<div align="center">
+
+**Obrigado por visitar meu perfil!**
+
+*Aprender, construir, colaborar e evoluir.*
+
+</div>
