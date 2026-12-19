@@ -1,8 +1,8 @@
 <div align="center">
 
-# Olá! Eu sou Paulo Jonathan Ribeiro Luz
+# Paulo Jonathan Ribeiro Luz
 
-### Desenvolvedor Full Stack em formação | Análise e Desenvolvimento de Sistemas
+### Desenvolvedor Full Stack em formação · Análise e Desenvolvimento de Sistemas
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=700&lines=Aprendizado+cont%C3%ADnuo+e+desenvolvimento;Tecnologia+para+resolver+problemas+reais;Colabora%C3%A7%C3%A3o%2C+curiosidade+e+evolu%C3%A7%C3%A3o" alt="Apresentação animada" />
 
@@ -17,187 +17,136 @@
 
 Sou bacharel em **Análise e Desenvolvimento de Sistemas pela Universidade de Fortaleza (UNIFOR)** e estou construindo minha trajetória profissional em Tecnologia da Informação.
 
-Participo do programa **Programadores do Amanhã**, aprofundando meus conhecimentos em desenvolvimento Full Stack, especialmente JavaScript, Node.js, APIs REST e bancos de dados.
+Participo do programa **Programadores do Amanhã**, aprofundando meus conhecimentos em JavaScript, Node.js, APIs REST e bancos de dados. Gosto de aprender, colaborar com equipes e transformar problemas em soluções práticas.
 
-Gosto de aprender, colaborar com outras pessoas e transformar problemas em soluções práticas. Também tenho interesse em inteligência artificial, infraestrutura, hardware e inclusão digital.
-
-**Meu objetivo:** conquistar uma oportunidade em tecnologia na qual eu possa contribuir com projetos reais, aprender com outras pessoas desenvolvedoras e continuar evoluindo profissionalmente.
-
----
+**Meu objetivo:** integrar uma equipe de tecnologia, contribuir com projetos reais e continuar evoluindo como desenvolvedor.
 
 ## Tecnologias e conhecimentos
 
 <div align="center">
 
-### Linguagens e desenvolvimento
-
-<img src="https://skillicons.dev/icons?i=python,js,java,nodejs,react" alt="Python, JavaScript, Java, Node.js e React" />
-
-### Banco de dados, ferramentas e documentação
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,postman" alt="PostgreSQL, MySQL, SQLite, Git, GitHub e Postman" />
+<img src="https://skillicons.dev/icons?i=python,js,java,nodejs,react,postgres,mysql,sqlite,git,github,postman" alt="Tecnologias e ferramentas" />
 
 </div>
 
 - **Desenvolvimento:** lógica de programação, Programação Orientada a Objetos e fundamentos Full Stack.
-- **Back-end e APIs:** Node.js, Express, APIs REST e documentação com Swagger/OpenAPI.
+- **Back-end:** Node.js, Express, APIs REST e documentação com Swagger/OpenAPI.
 - **Dados:** SQL e fundamentos de bancos relacionais.
-- **Outros interesses:** inteligência artificial, manipulação de dados, hardware e suporte técnico.
+- **Interesses:** inteligência artificial, manipulação de dados, hardware e inclusão digital.
 
-<sub>As tecnologias representam conhecimentos desenvolvidos na formação e em projetos práticos, em diferentes níveis de experiência.</sub>
+<sub>Os ícones representam tecnologias com as quais tive contato em estudos e projetos, em diferentes níveis de experiência.</sub>
 
 ---
 
-## Projetos e experiências
+## Projetos em destaque
 
-Esta seção reúne projetos colaborativos, aplicações em desenvolvimento, ideias autorais e experiências acadêmicas que fazem parte da minha trajetória.
+Minha vitrine de projetos reúne experiências colaborativas, projetos autorais em desenvolvimento e trabalhos acadêmicos. Cada projeto apresenta seu objetivo e minha participação.
 
-### 1. MercadoÁgil 2.0 — API de pedidos
+### Projeto principal · MercadoÁgil 2.0
 
-<div align="center">
-  <a href="https://github.com/agnesfernanda/mercadoagil-squad-4">
-    <img src="assets/mercadoagil-banner.svg" alt="MercadoÁgil 2.0 — API REST para gerenciamento de pedidos" width="100%" />
-  </a>
-</div>
+<a href="https://github.com/agnesfernanda/mercadoagil-squad-4"><img src="assets/mercadoagil-banner.svg" alt="MercadoÁgil 2.0 — API REST para gerenciamento de pedidos" width="100%" /></a>
 
-**Projeto colaborativo Full Stack | Squad 4**
+**API REST para gerenciamento de pedidos de marketplace | Projeto colaborativo — Squad 4**
 
-Desenvolvimento de uma **API REST para gerenciamento de pedidos de marketplace**, realizado em equipe. Foi uma experiência prática de desenvolvimento colaborativo, documentação, validação e integração de entregas.
-
-**Tecnologias do projeto:** Node.js, Express, PostgreSQL, Sequelize e Swagger/OpenAPI.
-
-**Minha participação**
+**Minha contribuição**
 - Documentação da API com Swagger UI e OpenAPI 3.0.3.
 - Organização e revisão de contratos e informações dos endpoints.
 - Participação na validação e nos testes da API.
-- Colaboração na consolidação da documentação técnica e integração das entregas por Pull Requests.
+- Colaboração na consolidação da documentação e integração por Pull Requests.
 
 <details>
-  <summary><strong>Ver detalhes das entregas e contribuições</strong></summary>
+<summary><strong>Ver entregas e detalhes da minha participação</strong></summary>
 
-  - [PR #39 — Finalização da documentação e validação da API](https://github.com/agnesfernanda/mercadoagil-squad-4/pull/39)
-  - [PR #40 — Adição da interface Swagger UI](https://github.com/agnesfernanda/mercadoagil-squad-4/pull/40)
+- [PR #39 — Finalização da documentação e validação da API](https://github.com/agnesfernanda/mercadoagil-squad-4/pull/39)
+- [PR #40 — Adição da interface Swagger UI](https://github.com/agnesfernanda/mercadoagil-squad-4/pull/40)
 
-  Minha atuação foi colaborativa e concentrada nas atividades descritas acima, sem atribuir a mim funcionalidades desenvolvidas por outras pessoas da equipe.
+Tecnologias do projeto: Node.js, Express, PostgreSQL, Sequelize e Swagger/OpenAPI. Minha atuação foi colaborativa e concentrada nas atividades descritas, sem atribuir a mim funcionalidades desenvolvidas por outras pessoas da equipe.
 </details>
 
-[**Acessar o repositório MercadoÁgil 2.0 →**](https://github.com/agnesfernanda/mercadoagil-squad-4)
+[**Explorar o repositório →**](https://github.com/agnesfernanda/mercadoagil-squad-4)
 
 ---
 
-### 2. Procurador de Vagas — projeto autoral
+### Projetos autorais
 
-<div align="center">
-  <img src="assets/procurador-vagas-banner.svg" alt="Conceito visual do Procurador de Vagas" width="100%" />
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/PJharp/PJharp/tree/preview/profile-interactive-readme"><img src="assets/procurador-vagas-banner.svg" alt="Procurador de Vagas" width="100%" /></a>
+<strong>Procurador de Vagas</strong><br/>
+<sub>Em planejamento</sub>
+<p>Aplicação para reunir oportunidades, filtrar vagas por localidade e modalidade e organizar candidaturas.</p>
+<details><summary>Ver escopo planejado</summary>
+Busca em diferentes fontes, filtros, histórico de candidaturas, alertas e estudo de automações respeitando os termos das plataformas.
+</details>
+</td>
+<td width="50%" valign="top">
+<img src="assets/organizador-arquivos-banner.svg" alt="Organizador de Arquivos" width="100%" />
+<strong>Organizador de Arquivos</strong><br/>
+<sub>Em desenvolvimento</sub>
+<p>Aplicação em Python para selecionar diretórios, identificar arquivos e apoiar a organização de documentos.</p>
+<details><summary>Ver evolução</summary>
+Seleção de pastas, identificação e contagem de PDFs, imagens e documentos Word; planejamento de interface gráfica minimalista em tema escuro.
+</details>
+</td>
+</tr>
+</table>
 
-**Status: planejamento e definição da arquitetura**
+<sub>Os banners dos dois projetos autorais são ilustrações conceituais, não capturas de aplicações prontas.</sub>
 
-Ideia de uma aplicação para facilitar a busca e a organização de oportunidades profissionais, reunindo vagas de diferentes fontes em um só lugar.
-
-**Funcionalidades planejadas**
-- Busca de oportunidades em diferentes fontes.
-- Filtros por localidade e modalidade de trabalho (remoto, híbrido ou presencial).
-- Organização do histórico de candidaturas e etapas dos processos seletivos.
-- Registro de vagas de interesse e acompanhamento.
-- Alertas de novas oportunidades compatíveis com os critérios definidos.
-- Estudo futuro de recursos de apoio ao preenchimento de candidaturas, respeitando as regras e os termos de cada plataforma.
-
-**Objetivo técnico:** transformar uma necessidade real em um projeto de portfólio, aplicando conhecimentos de APIs, banco de dados, automação, integração de serviços e desenvolvimento Full Stack.
-
-<sub>Projeto em fase de planejamento; as funcionalidades acima são objetivos, não recursos já implementados.</sub>
-
----
-
-### 3. Organizador de Arquivos — aplicação em desenvolvimento
-
-**Projeto autoral em Python**
-
-Aplicação pensada para facilitar a seleção e a organização de pastas com diferentes tipos de documentos.
-
-**Etapas já exploradas**
-- Seleção de diretórios pelo usuário.
-- Identificação e contagem de arquivos por tipo.
-- Testes com documentos PDF, imagens e arquivos Word.
-- Planejamento de uma interface gráfica com tema escuro e visual minimalista.
-
-**Objetivo:** evoluir a aplicação para uma ferramenta prática de organização de arquivos, consolidando conhecimentos de Python, manipulação de arquivos e interfaces gráficas.
-
-<sub>Projeto em desenvolvimento; a interface e as funcionalidades finais ainda serão evoluídas.</sub>
-
----
-
-### 4. Projetos acadêmicos e experiências anteriores
+### Projetos acadêmicos e outras experiências
 
 <details>
-  <summary><strong>Calculadora de Gastos — Python</strong></summary>
-
-  Projeto de prática de lógica de programação com foco na organização e no controle de despesas.
+<summary><strong>Calculadora de Gastos — Python</strong></summary>
+Projeto de prática de lógica de programação com foco na organização e no controle de despesas.
 </details>
 
 <details>
-  <summary><strong>Agenda Pessoal</strong></summary>
-
-  Projeto acadêmico voltado à organização de compromissos e atividades, com foco nos fundamentos de desenvolvimento.
+<summary><strong>Agenda Pessoal</strong></summary>
+Projeto acadêmico voltado à organização de compromissos e atividades.
 </details>
 
 <details>
-  <summary><strong>Minha Universidade — Java</strong></summary>
+<summary><strong>Minha Universidade — Java</strong></summary>
+Projeto acadêmico para praticar classes, objetos, herança, encapsulamento e ArrayList.
+</details>
 
-  Projeto acadêmico para praticar Programação Orientada a Objetos, incluindo classes, objetos, herança, encapsulamento e ArrayList.
+<details>
+<summary><strong>Inclusão Digital — iniciativa independente</strong></summary>
+Recuperação e montagem de computadores para crianças e adolescentes de comunidades em situação de vulnerabilidade social, buscando ampliar o acesso à tecnologia.
 </details>
 
 ---
 
-### 5. Inclusão Digital — iniciativa independente
+## Minha trajetória
 
-Iniciativa de recuperação e montagem de computadores para crianças e adolescentes de comunidades em situação de vulnerabilidade social, buscando ampliar o acesso à tecnologia.
-
-Essa experiência representa meu interesse em utilizar conhecimentos técnicos para contribuir com pessoas e comunidades.
-
----
-
-## Minha trajetória na tecnologia
-
-| Etapa | Experiência e evolução |
-|---|---|
-| Formação acadêmica | Bacharelado em Análise e Desenvolvimento de Sistemas — UNIFOR |
-| Fundamentos | Lógica de programação, Python e Java |
-| Projetos acadêmicos | POO, aplicações e resolução de problemas |
-| Formação complementar | Programadores do Amanhã |
-| Desenvolvimento Full Stack | JavaScript, Node.js, APIs REST e bancos de dados |
-| Experiência colaborativa | MercadoÁgil 2.0 — documentação, validação e integração |
-| Projetos autorais | Organizador de Arquivos e planejamento do Procurador de Vagas |
-| Próximo passo | Evoluir projetos de portfólio e conquistar uma oportunidade em TI |
-
----
+- **Formação:** Bacharelado em Análise e Desenvolvimento de Sistemas — UNIFOR.
+- **Fundamentos:** lógica de programação, Python e Java.
+- **Formação complementar:** Programadores do Amanhã.
+- **Desenvolvimento Full Stack:** JavaScript, Node.js, APIs REST e bancos de dados.
+- **Experiência colaborativa:** MercadoÁgil 2.0 — documentação, validação e integração.
+- **Projetos autorais:** Organizador de Arquivos e planejamento do Procurador de Vagas.
 
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PJharp&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PJharp&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=PJharp&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PJharp&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=PJharp&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=PJharp&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
 ---
 
-## Vamos nos conectar?
-
-Tenho interesse em oportunidades de entrada na área de tecnologia, colaboração em projetos e troca de conhecimentos.
+## Contato
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/paulo-luz-899303434/"><img src="https://img.shields.io/badge/LinkedIn-Paulo_Luz-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:paulo.anime3@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-</div>
-
-<div align="center">
+<a href="https://www.linkedin.com/in/paulo-luz-899303434/"><img src="https://img.shields.io/badge/LinkedIn-Paulo_Luz-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:paulo.anime3@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
 **Obrigado por visitar meu perfil!**
 
 *Aprender, construir, colaborar e evoluir.*
-
 </div>
